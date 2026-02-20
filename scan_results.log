@@ -1,0 +1,9 @@
+PS C:\Users\dhans\OneDrive\Desktop\Syntecxhub_Project_PortScanner> & C:/Users/dhans/AppData/Local/Programs/Python/Python312/python.exe c:/Users/dhans/OneDrive/Desktop/Syntecxhub_Project_PortScanner/Scanner.py
+2026-02-19 17:10:23,464 - INFO - [+] Port 135 is OPEN on 127.0.0.1
+2026-02-19 17:10:25,009 - INFO - [+] Port 445 is OPEN on 127.0.0.1
+2026-02-19 17:10:27,105 - INFO - [+] Port 902 is OPEN on 127.0.0.1
+2026-02-19 17:10:27,528 - INFO - [+] Port 912 is OPEN on 127.0.0.1
+2026-02-19 17:10:59,930 - INFO - [+] Port 135 is OPEN on 127.0.0.1
+2026-02-19 17:11:01,471 - INFO - [+] Port 445 is OPEN on 127.0.0.1
+2026-02-19 17:11:03,562 - INFO - [+] Port 902 is OPEN on 127.0.0.1
+2026-02-19 17:11:04,012 - INFO - [+] Port 912 is OPEN on 127.0.0.1
